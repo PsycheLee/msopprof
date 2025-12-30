@@ -54,7 +54,7 @@ build_tool_dependencies = [
 
 def update_msopscommon(args):
     if args.revision is None:
-        exec_cmd(["git", "submodule", "update", "--init", "--depth=1", "--jobs=4", "msopscommon"])
+        exec_cmd(["git", "submodule", "update", "--remote", "--depth=1", "--jobs=4", "msopscommon"])
     else:
         os.chdir("msopscommon")
         exec_cmd(["git", "fetch", "--tags"])
